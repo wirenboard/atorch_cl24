@@ -8,7 +8,7 @@ setup(
     author_email="boger@wirenboard.com",
     packages=find_packages(),
     install_requires=[
-        "hid",  # Ensure the hid package is available via pip
+        "hidapi",  # Ensure the hid package is available via pip
     ],
     entry_points={
         "console_scripts": [
